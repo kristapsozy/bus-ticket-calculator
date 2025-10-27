@@ -1,12 +1,12 @@
-package lv.proofit.ticketcalculator;
+package lv.proofit.buspricing;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class BusTicketCalculatorApplication {
+public class BusTicketPricingApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(BusTicketCalculatorApplication.class, args);
+        SpringApplication.run(BusTicketPricingApplication.class, args);
     }
 }

@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: bus-ticket-calculator
+
+app:
+  security:
+    draft-price:
+      username: draft-price-user
+      password: test-secret
+
+pricing:
+  base-price:
+    provider: mock
+  tax-rate:
+    provider: mock
